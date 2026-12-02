@@ -1,0 +1,23 @@
+{
+  "name": "ReadyChessGo",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "ReadyChessGo": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "ReadyChessGoServer": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "ReadyChessGoClient": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}
